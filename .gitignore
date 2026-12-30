@@ -1,0 +1,31 @@
+# Build artifacts (Linux kernel module)
+*.ko
+*.o
+*.mod
+*.mod.c
+*.mod.o
+*.cmd
+Module.symvers
+modules.order
+
+# Firmware, images, and binary captures
+*.bin
+*.img
+*.asm
+*.log
+*.pcap
+
+# Host unit test binaries
+drivers/econet-dmt-open/tests/test_ghs
+drivers/econet-dmt-open/tests/test_vdsl2
+
+# Editor, Python, and OS temp files
+__pycache__/
+.DS_Store
+*.swp
+*.bak
+*.orig
+*.rej
+
+# Local optional privacy denylist (never commit)
+.privacy-denylist.local

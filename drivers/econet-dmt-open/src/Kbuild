@@ -1,0 +1,2 @@
+obj-m += econet_dmt_open.o
+econet_dmt_open-y := dmt_open_main.o econet_dmt_hal.o econet_dmt_afe.o econet_dmt_ghs.o econet_dmt_ghs_hw.o econet_dmt_vdsl2.o econet_dmt_vdsl_hw.o econet_dmt_compat.o
